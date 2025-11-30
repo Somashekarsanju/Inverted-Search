@@ -1,0 +1,33 @@
+Create a database from multiple text files
+
+Search for any word and list files where it appears
+
+Count how many times a word occurs in each file
+
+Display the database in a structured format
+
+Save database into a file for later use
+
+Update database from previously saved file
+
+📌 Data Structures Used:
+
+Hash Table → To index words efficiently
+
+Linked Lists → To manage multiple files per word entry
+
+Main Node → Stores each unique word
+
+Sub Node → Stores file name + occurrence count
+
+🔍 Hashing Logic:
+
+First character of word decides hash index
+
+Supports: A-Z, a-z, and special entries
+
+🎯 Purpose:
+
+Fast searching of words across multiple documents
+
+Demonstrates file handling, hashing, and pointer concepts
